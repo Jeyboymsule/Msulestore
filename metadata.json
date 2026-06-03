@@ -1,0 +1,6 @@
+{
+  "name": "Msulestore electronic",
+  "description": "Duka la vifaa vya kielektroniki na huduma za matengenezo ya kompyuta na simu lililounganishwa na WhatsApp na Facebook. Ina msaidizi wa AI kugundua matatizo ya vifaa vya kielektroniki.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
